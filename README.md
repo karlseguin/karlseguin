@@ -1,6 +1,8 @@
 ### Hi.
 
-I work at Lightpanda, writing a [browser](https://github.com/lightpanda-io/browser/) from scratch. 
+I work at Lightpanda, writing a [browser](https://github.com/lightpanda-io/browser/) from scratch.
+
+I've been "working" on a facet-driven embedded database [facetdb](https://github.com/karlseguin/facetdb).
 
 I've mostly been focused on Zig for the last 3 years. But I *love* Elixir. Go's ok. If you're interested in learning Zig, check out my [Learning Zig](https://www.openmymind.net/learning_zig/) series of blog posts. AI's a useful tool, I use it as such.
 
