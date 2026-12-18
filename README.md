@@ -1,6 +1,6 @@
 ### Hi.
 
-I work at Lightpanda, writing a [browser](https://github.com/lightpanda-io/browser/) from scratch.
+I work at Lightpanda, writing a [browser](https://github.com/lightpanda-io/browser/).
 
 I've been "working" on a [facet-driven embedded database: facetdb](https://github.com/karlseguin/facetdb).
 
